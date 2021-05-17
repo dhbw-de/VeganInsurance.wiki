@@ -32,7 +32,7 @@ Image, Name               | Demographics                                   |   P
 
 ## User Story / Epic
 
-[Bikeguard Beispiel](https://github.com/dhbw-de/bikeguard/issues/8)
+
 
 
 
